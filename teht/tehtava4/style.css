@@ -1,0 +1,21 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+table {
+  background-color: white;
+}
+
+th,
+td {
+  vertical-align: middle;
+}
+
+footer {
+  margin-top: 40px;
+}

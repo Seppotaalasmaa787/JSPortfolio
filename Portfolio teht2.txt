@@ -1,0 +1,134 @@
+
+----------------------------------------------------------------------------------------------------------------------
+
+Tehtävä 1
+
+Mitä tein:
+Toteutin ohjelman, joka tarkistaa onko annettu sana palindromi. Ohjelma palauttaa tiedon siitä onko sana sama etu ja takaperin.
+
+miten tein: 
+Toteutin ratkaisun niin että, kävin merkkijonon silmukassa läpi ja rakensin siitä käännetyn version. 
+Tämän jälkeen vertasin alkuperäistä sanaa ja käännetyä sanaa toisiinsa. 
+
+miksi tein:
+Tehtävässä oli tarkoitus harjoitella merkkijonon käsittelyä, ehtolauseita ja silmukoita
+
+mitä opin:
+Opin käsittelemään merkkijonoja ja ehtolauseita.
+
+mitä jäi vielä oppimatta:
+tässä vaiheessa jäi oppimatta se että miten syötteitä voisi käsitellä paremmin. mm että ohjelma ottaisi huomioon
+isot ja pienet kirjaimet sekä ylimääräiset välilyönnit. 
+
+miten onnistuin:
+Mielestäni onnistuin hyvin
+
+mitä tekisin toisin:
+Tekisin ohjelmasta hieman käyttäjäystävällisemmän
+
+-------------------------------------------------------------------------------------------------------------------------
+
+tehtävä 2
+
+Mitä tein:
+Toteutin yksinkertaisen puhelinluettelon, johon voidaan lisätä henkilön nimi ja puhelinnumero, sekä hakea lisätty numero
+
+miten tein: 
+Jokaisesta henkilöstä muodostettiin olio, jolle annettiin nimi ja numero. lisäksi tein funktion joka etsii annetun nimen perusteella numeron 
+
+miksi tein:
+Tehtävässä oli tarkoitus harjoitella taulukoiden, olioiden ja funktioiden käyttöä.
+
+mitä opin:
+Opin tallentamaan tietoa taulukkoon, käsittelemään olioita ja hakemaan tietoa taulukosta. 
+
+mitä jäi vielä oppimatta:
+tässä vaiheessa jäi oppimatta se että miten ohjelma voisi käsitellä useampia henkilöitä ja estää esimerkiksi saman henkilön lisäämisen 
+monesti
+
+miten onnistuin:
+Mielestäni onnistuin hyvin
+
+mitä tekisin toisin:
+Tekisin ohjelmaan laajemman käyttöliittymän, jossa kaikki lisätyt henkilöt näkyisivät listana. 
+
+----------------------------------------------------------------------------------------------------------------------
+
+Tehtävä 3
+
+Mitä tein:
+Toteutin olio ohjelmointia JavaScriptillä. määrittelin yliluokan henkilö ja siitä periytyvän urheilija luokan. 
+
+miten tein: 
+Toteutin ratkaisun niin että, loin henkilö luokan ja siitä periytyvän urheilija luokan, johon lisätään urheilijalle tiedot. 
+
+miksi tein:
+Tehtävässä oli tarkoitus harjoitella luokkia, periytymistä, metodeja sekä getterien ja setterien käyttöä. 
+
+mitä opin:
+Opin käsittelemään miten olio-ohjelmoinnin periaatteet toimivat javascriptissä. 
+
+mitä jäi vielä oppimatta:
+tässä vaiheessa jäi oppimatta se että miten oliot toimivat osana laajempaa sovellusta. 
+
+miten onnistuin:
+Mielestäni onnistuin hyvin, koska sain toteutettua vaaditut luokat ja niiden toiminnan. 
+
+mitä tekisin toisin:
+Tekisin ohjelmasta visuaalisemman nyt se toimi vain terminaalissa. 
+
+-------------------------------------------------------------------------------------------------------------------------
+
+Tehtävä 4
+
+Mitä tein:
+Tässä tehtävässä toteutin puhelinluettelolle käyttöliittymän, 
+jossa voidaan tarkastella koko puhelinluetteloa taulukossa ja hakea henkilön puhelinnumero nimen perusteella.
+
+miten tein: 
+Käytin html:llää, css:ssää, jQuerya ja node.js palvelinta. taulukon tiedot haettiin json muodossa. Lisäksi toteutin hakusivun
+jossa käyttäjä syöttää nimen ja hakee vastaavan puhelinnumeron.
+
+miksi tein:
+Tehtävässä oli tarkoitus harjoitella asiakas-palvelin mallia, JSON datan hakua sekä käyttöliittymän rakentamista.  
+
+mitä opin:
+Opin käyttämään getJSON hakua, rakentamaan taulukon palvelimelta tulevasta datasta. 
+
+mitä jäi vielä oppimatta:
+tässä vaiheessa jäi oppimatta virheenkäsitellystä. 
+
+miten onnistuin:
+Mielestäni onnistuin hyvin, koska sain ohjelman toimimaan niin kuin pitää. 
+
+mitä tekisin toisin:
+Tekisin hausta joustavamman esim niin ettei kirjainkoko vaikuttaisi hakutulokseen. 
+
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Tehtävä 5
+
+Mitä tein:
+Tässä tehtävässä laajensin puhelinluettelosovellusta niin että käyttäjä voi lisätä uusia tietoja muokata olemassa olevaa ja poistaa. 
+
+miten tein: 
+Tein niin että taulukkoon tallennettuja tietoja voi muokata update pyynnöllä, poistaa delete pyynnöllä ja lisätä post pyynnöllä. 
+
+miksi tein:
+Tehtävässä oli tarkoitus harjoitella CRUD-toimintoja javaScriptissä. 
+
+mitä opin:
+Opin käyttämään HTTP-metodeja get, post, put ja delete käytännössä. 
+
+mitä jäi vielä oppimatta:
+tässä vaiheessa jäi oppimatta virheenkäsitellystä. 
+
+miten onnistuin:
+Mielestäni onnistuin hyvin, koska sain kaikki perustoiminnnot toimimaan. 
+
+mitä tekisin toisin:
+Mielestäni sovellus on jo nyt hyvä niin keksi parannettavaa. 
+
+-------------------------------------------------------------------------------------------------------------------------
+

@@ -1,0 +1,57 @@
+Palauteosio
+
+kurssin aikana oppimani asiat
+
+Kurssin alussa webohjelmointi osaamiseni oli aika perustasolla. HTML ja JavaScript kielet olivat alustavasti tuttuja 
+joitakin perusasioita osasin. En vielä ymmärtänyt miten käyttöliittymä, javascript ja palvelin toimivat yhdessä. 
+kurssin aikana opin tekemään selainpohjaisia käyttöliittymiä, käyttämään bootsträpiä ulkoasujen rakentamiseen jsekä hyödyntämään 
+javascriptiä dynaamisesti toimivien sivujen tekemisessä. 
+
+lähtötaso vs nykytaso
+
+Kurssin alussa ymmärsin lähinnä yksinkertaisia koodiesimerkkejä, mutta nyt osaan hahmottaaa paremmin kokonaisen web sovelluksen rakennetta.
+
+
+ajankäyttö suhteessa kurssin laajuuteen
+
+Kurssiin käytin aikaa viikkottain noin 7h. Luentoon meni aikaa se 3h lisäksi itsenäisesti harjoittelin codeacademyllä html ja javascript
+noin 2h viikossa sekä harjoitustehtäviin meni aikaa noin 2h per tehtävä. 
+
+oppimista tukevat asiat
+
+oppimista tukivat useat käytännön tehtävät, joissa pääsi itse tekemään. itse monesti opin enemmän itse tekemällä kuin pelkästään kuuntelemalla
+
+
+oppimista häirinneet asiast
+
+Välillä luentojen seuraaminen oli haastellista ja vaikea pitää fokus luennossa. 
+
+
+ohjaus ja avun saaminen 
+
+Koen että apua olisi mahdollista saada silloin kun on tarvetta
+
+kurssin kohokohdat
+
+se kun saa jonkin harjoitustehtävän toimimaan kunnolla ja oikein
+
+
+mitä jäin kaipaamaan.
+
+olisin ehkä kaivannut sitä miten kokonaisia pieniä projekteja rakennetaan alusta loppuun yhtenäisesti. 
+
+
+tulevaisuuden suunnitelmat webohjelmointiin liittyen.
+
+todennäköisesti harjoittelupaikassa pääsen webojelmoimaan javascriptillä ja reactilla. Joten tulevaisuuden pääsen käyttäämään opittuja asioita hyödyksi.
+
+
+
+
+
+
+teht 4
+
+
+Portfolio on toteutettu bootsträpin komponenteilla. en käyttänyt valmiita bootsrap templatea sellaisenaan. 
+
